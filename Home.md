@@ -5,7 +5,7 @@
 
 Welcome to the Lightshard wiki!
 
-* [Getting Started](todo)
+* [Getting Started](Getting-Started)
 * [Custom HTML Elements](todo)
 * [CSS Overview](todo)
 * [JS Overview](todo)
